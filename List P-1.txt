@@ -1,0 +1,8 @@
+
+others and
+
+1. The Linux Command Line – William Shotts
+2. How Linux Works: What Every Superuser Should Know – Brian Ward
+3. Linux Bible – Christopher Negus
+4. Linux Pocket Guide – Daniel J. Barrett
+5. UNIX and Linux System Administration Handbook – Evi Nemeth
